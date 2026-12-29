@@ -19,7 +19,7 @@ function convert(){
 
     }
     else{
-        result.textContent = "Select a unit";
+        window.alert("Please select a conversion option.");
     }
 
 }
